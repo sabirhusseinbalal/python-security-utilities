@@ -85,4 +85,4 @@ Each project helped me learn core concepts like hashing, encryption, authenticat
 5. 👉 **Security, Encryption & Utilities**
 6. [CLI, GUI & Small Apps](https://github.com/sabirhusseinbalal/python-cli-gui-apps)
 7. [Automation Systems & Bots](https://github.com/sabirhusseinbalal/python-automation-systems)
-8. [Advanced Python Projects](https://github.com/sabirhusseinbalal/python-advanced-projects)
+8. [Advanced Python Project](https://github.com/sabirhusseinbalal/python-advanced-project)
